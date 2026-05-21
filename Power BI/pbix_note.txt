@@ -1,0 +1,3 @@
+The Power BI (.pbix) file was excluded from GitHub due to large file size limitations.
+
+Dashboard screenshots and project documentation are available in this repository.
